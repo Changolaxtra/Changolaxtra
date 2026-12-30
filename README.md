@@ -52,5 +52,17 @@ Areas I focus on:
   <img src="resources/claude.svg" title="Claude" alt="Claude" width="60" height="60"/>&nbsp;
 </div>
 
+### Featured Projects :
+- [strands-study-agent](https://github.com/Changolaxtra/strands-study-agent) — Claude-powered study/quiz assistant that answers strictly from a local Markdown knowledge base, built with AWS Bedrock (Strands Agents).
+- [petstore-api-mcp-sample](https://github.com/Changolaxtra/petstore-api-mcp-sample) — NestJS REST API (Swagger Petstore) paired with an MCP server exposing the same domain as LLM-callable tools.
+- [java-selenium-practice](https://github.com/Changolaxtra/java-selenium-practice) — UI and REST API test-automation practice suite using Java 21 and Selenium WebDriver.
+- [java-playwright-practice](https://github.com/Changolaxtra/java-playwright-practice) — Same test-automation practice suite, built with Java 21 and Playwright.
+- [ts-playwright-practice](https://github.com/Changolaxtra/ts-playwright-practice) — TypeScript and Playwright version of the same test-automation practice project.
+- [lambda-dagger](https://github.com/Changolaxtra/lambda-dagger) — AWS Lambda scaffold using the AWS Java SDK 2.x, deployed via SAM.
+- [md-annotator](https://github.com/Changolaxtra/md-annotator) — "MD Daily Notes" app built with Java and Spring Boot, run via Docker Compose.
+- [rate-limiter](https://github.com/Changolaxtra/rate-limiter) — Reusable Spring Boot library implementing annotation-based API rate limiting with the Token Bucket algorithm.
+- [GameOfLife](https://github.com/Changolaxtra/GameOfLife) — Java implementation of Conway's Game of Life with configurable world size and generations.
+- [cqrs-event-springboot-m](https://github.com/Changolaxtra/cqrs-event-springboot-m) — Spring Boot microservices example implementing CQRS with event sourcing and DDD.
+
 ### My Online Resources:
-- 🎥 [Menos Config, Más Código (Less config, more code)](https://www.youtube.com/watch?v=xLZurD0hwl8)
+- [Menos Config, Más Código (Less config, more code)](https://www.youtube.com/watch?v=xLZurD0hwl8)
