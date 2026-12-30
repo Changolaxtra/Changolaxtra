@@ -1,66 +1,55 @@
 ### Hi there 👋
-I'm a Lead Software Engineer at EPAM Systems! 🇲🇽
+I'm a Software Architect!
 
 <div id="badges">
   <a href="https://www.linkedin.com/in/daniel-rojas/">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
+    <img src="resources/linkedin-badge.svg" alt="LinkedIn Badge" width="139" height="35"/>
   </a>  
 </div>
+<p>
 
-And I'm doing some extra stuff like:
-- 🏅 Certified Technical Interviewer 
-- 👨‍🏫 Java Mentor
-- 💫 EngX Mentor
+I’m a Software Architect who grew out of a career building and leading engineering teams across large-scale enterprise systems. My work centers on cloud-native architecture and AWS: designing systems that scale reliably, defining the technical direction for complex platforms, and migrating legacy systems into modern, resilient infrastructure.
 
-To give you more details: 
+Coming to architecture through technical leadership shapes how I work. I care about growing engineers, building trust within a team, and creating an environment where people do their best work. Good architecture only delivers value when the team behind it can build, operate, and evolve it, so I care as much about how a team ships as what it ships.
 
-I'm a Backend Developer with more than 14 years of experience crafting applications with Java and some other technologies like NodeJS, Python and a little bit of Angular, passioned about software architecture, clean code and clean design!
+Technically, I work across Java, Spring Boot, Kafka, and AWS (Solutions Architect Associate and Developer Associate certified), with additional experience in Angular, Node.js, and Python. That range lets me guide full-stack initiatives and stay hands-on where it counts: design reviews, proofs of concept, and critical code paths. I’m also actively exploring Spec-Driven Development and AI-assisted engineering workflows with tools like Claude and GitHub Copilot, using them to speed up delivery without compromising code quality or architectural clarity.
 
-I really like to lead teams, build confidence and help others to grow! 🌱
+Areas I focus on:
 
-Proven record of success with different types of customers covering areas like aircraft maintenance, telecommunications, banking, e-commerce, attraction parks and travel, evaluated as a key player and positive person, work performed successfully in a multicultural environment.
+- Cloud-native architecture, system design, and AWS migrations
+- Technical leadership — mentoring, code quality, and engineering standards
+- Large-scale distributed systems and enterprise web platforms
+- Architectural decisions that balance scalability, cost, and maintainability
+- Spec-Driven Development and AI-assisted software delivery
 
-Experienced in 🚀 :
-- Development of large and complex enterprise web solutions.
-- Code Standards, Refactoring and best practices.
-- System Design and Migrations
-
-Strength 💪 : Curious and proactive to work with new technologies, self-organized, easy to teach others and focused on success.
-
-### 🎓 Certifications :
+### Certifications :
 <div>
-    <a href="https://www.credly.com/badges/f63357a7-3fc6-468f-bbd3-b95bc60183ec">
-    <img src="https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" title="AWS Certified Solutions Architect – Associate" alt="AWS Certified Solutions Architect – Associate" width="140" height="140"/>
+    <a href="https://www.credly.com/badges/1509adfe-1f61-4a0c-b0bb-940551019844">
+    <img src="resources/claude-architect-foundations-badge.png" title="Claude Certified Architect – Foundations" alt="Claude Certified Architect – Foundations" width="140" height="140"/></a>&nbsp;
+  <a href="https://www.credly.com/badges/f63357a7-3fc6-468f-bbd3-b95bc60183ec">
+    <img src="resources/aws-saa-badge.png" title="AWS Certified Solutions Architect – Associate" alt="AWS Certified Solutions Architect – Associate" width="140" height="140"/>
   </a>&nbsp;
   <a href="https://www.credly.com/badges/621e2f38-235e-4dd1-842b-f58af304c33d">
-    <img src="https://images.credly.com/size/340x340/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png" title="AWS Certified Developer – Associate" alt="AWS Certified Developer – Associate" width="140" height="140"/>
+    <img src="resources/aws-dva-badge.png" title="AWS Certified Developer – Associate" alt="AWS Certified Developer – Associate" width="140" height="140"/>
   </a>&nbsp;
   <a href="https://www.credential.net/dd5ad3c5-90e5-42db-966d-10143efe8b5a">
-    <img src="https://templates.images.credential.net/16590187933301617801540872729153.png" title="GCP Associate Cloud Engineer" alt="GCP Associate Cloud Engineer" width="140" height="140"/></a>&nbsp;
+    <img src="resources/gcp-ace-badge.png" title="GCP Associate Cloud Engineer" alt="GCP Associate Cloud Engineer" width="140" height="140"/></a>&nbsp;
 </div>
 
-### :hammer_and_wrench: Languages and Tools :
+### Experience on:
 
 <div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original-wordmark.svg" title="Java" alt="Java" width="60" height="60"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/spring/spring-original-wordmark.svg" title="Spring" alt="Spring" width="60" height="60"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/graphql/graphql-plain.svg" title="GraphQL" alt="GraphQL" width="60" height="60"/>&nbsp;
-   <img src="https://github.com/devicons/devicon/blob/master/icons/gatling/gatling-original.svg" title="Gatling" alt="Gatling" width="60" height="60"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original-wordmark.svg" title="NodeJS" alt="NodeJS" width="60" height="60"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="60" height="60"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-original.svg" title="TypeScript" alt="TypeScript" width="60" height="60"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/angularjs/angularjs-original.svg" title="Angular" **alt="Angular" width="60" height="60"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" title="Python" alt="Python" width="60" height="60"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="60" height="60"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/googlecloud/googlecloud-original.svg" title="GCP" alt="GCP" width="60" height="60"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/firebase/firebase-plain-wordmark.svg" title="Firebase" alt="Firebase" width="60" height="60"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original-wordmark.svg" title="Docker" **alt="Docker" width="60" height="60"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/kubernetes/kubernetes-plain.svg" title="Kubernetes" **alt="Kubernetes" width="60" height="60"/>&nbsp;
-      <img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg" title="MySQL" **alt="MySQL" width="60" height="60"/>&nbsp;
-        <img src="https://github.com/devicons/devicon/blob/master/icons/mongodb/mongodb-original-wordmark.svg" title="MongoDb" **alt="MongoDb" width="60" height="60"/>&nbsp;
-          <img src="https://github.com/devicons/devicon/blob/master/icons/redis/redis-original.svg" title="Redis" **alt="Redis" width="60" height="60"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/jenkins/jenkins-original.svg" title="Jenkins" **alt="Jenkins" width="60" height="60"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" **alt="Git" width="60" height="60"/>
+  <img src="resources/aws.svg" title="AWS" alt="AWS" width="60" height="60"/>&nbsp;
+  <img src="resources/gcp.svg" title="GCP" alt="GCP" width="60" height="60"/>&nbsp;
+  <img src="resources/terraform.svg" title="Terraform" alt="Terraform" width="60" height="60"/>&nbsp;
+  <img src="resources/docker.svg" title="Docker" alt="Docker" width="60" height="60"/>&nbsp;
+  <img src="resources/java.svg" title="Java" alt="Java" width="60" height="60"/>&nbsp;
+  <img src="resources/spring.svg" title="Spring" alt="Spring" width="60" height="60"/>&nbsp;
+  <img src="resources/nodejs.svg" title="NodeJS" alt="NodeJS" width="60" height="60"/>&nbsp;
+  <img src="resources/typescript.svg" title="TypeScript" alt="TypeScript" width="60" height="60"/>&nbsp;
+  <img src="resources/kafka.svg" title="Kafka" alt="Kafka" width="60" height="60"/>&nbsp;
+  <img src="resources/datadog.svg" title="Datadog" alt="Datadog" width="60" height="60"/>&nbsp;
+  <img src="resources/claude.svg" title="Claude" alt="Claude" width="60" height="60"/>&nbsp;
 </div>
 
 ### My Online Resources:
